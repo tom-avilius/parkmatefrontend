@@ -1,0 +1,132 @@
+.pm-terms {
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--pm-bg, #0b0d0e);
+  color: var(--pm-text, #f3f5f7);
+  padding: 32px 28px 72px;
+  box-sizing: border-box;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.pm-terms__container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.pm-terms__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.pm-terms__back {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid var(--pm-border, #24292e);
+  background-color: #101315;
+  color: var(--pm-text, #f3f5f7);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pm-terms__back:hover {
+  border-color: rgba(65, 229, 111, 0.5);
+}
+
+.pm-terms__badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--pm-green, #41e56f);
+  padding: 5px 10px;
+  border-radius: 999px;
+  background-color: rgba(65, 229, 111, 0.1);
+  border: 1px solid rgba(65, 229, 111, 0.25);
+}
+
+.pm-terms__header {
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--pm-border, #24292e);
+}
+
+.pm-terms__title {
+  margin: 0 0 10px;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--pm-text, #f3f5f7);
+}
+
+.pm-terms__lead {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--pm-muted, #b4bcc4);
+}
+
+.pm-terms__sections {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.pm-terms__section {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #101315;
+  border: 1px solid var(--pm-border, #24292e);
+}
+
+.pm-terms__section h2 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--pm-text, #f3f5f7);
+}
+
+.pm-terms__section p {
+  margin: 0 0 10px;
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--pm-muted, #b4bcc4);
+}
+
+.pm-terms__section p:last-child {
+  margin-bottom: 0;
+}
+
+.pm-terms__section ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pm-terms__section li {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--pm-muted, #b4bcc4);
+}
+
+.pm-terms__section strong {
+  color: var(--pm-text, #f3f5f7);
+}
+
+@media (max-width: 640px) {
+  .pm-terms {
+    padding: 20px 16px 56px;
+  }
+
+  .pm-terms__section {
+    padding: 16px;
+  }
+}

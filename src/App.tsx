@@ -12,6 +12,8 @@ import OwnerEarningsPage from "./pages/ownerEarnings/ownerEarnings.tsx";
 import FindParkingPage, {
   type ParkingFacility,
 } from "./pages/findParking/findParking.tsx";
+import TermsPage from "./pages/terms/terms.tsx";
+import Footer from "./components/footer/footer.tsx";
 
 export type AppPage =
   | "home"
@@ -19,7 +21,8 @@ export type AppPage =
   | "customer-dashboard"
   | "owner-dashboard"
   | "owner-earnings"
-  | "find-parking";
+  | "find-parking"
+  | "terms";
 
 function scrollToHash(hash: string): void {
   const id = hash.replace(/^#/, "");
@@ -114,8 +117,8 @@ export default function App() {
     <div>
       <Navbar
         onNavigate={handleNavigate}
-        showLogin={!isDashboard && page !== "find-parking"}
-        showListSpace={page !== "customer-dashboard"}
+        showLogin={!isDashboard && page !== "find-parking" && page !== "terms"}
+        showListSpace={!isDashboard}
       />
 
       {page === "login" && (
@@ -166,6 +169,8 @@ export default function App() {
         />
       )}
 
+      {page === "terms" && <TermsPage onBack={() => goToPage(previousPage)} />}
+
       {page === "home" && (
         <main>
           <Hero
@@ -180,6 +185,8 @@ export default function App() {
           <ForPartners onGetStarted={() => goToPage("login")} />
         </main>
       )}
+
+      <Footer onOpenTerms={() => goToPage("terms")} />
     </div>
   );
 }

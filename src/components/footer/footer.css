@@ -1,0 +1,41 @@
+.pm-footer {
+  width: 100%;
+  background-color: var(--pm-bg, #0b0d0e);
+  border-top: 1px solid var(--pm-border, #24292e);
+  padding: 18px 28px;
+  box-sizing: border-box;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.pm-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pm-footer__copy {
+  font-size: 0.82rem;
+  color: var(--pm-muted, #b4bcc4);
+}
+
+.pm-footer__link {
+  font-size: 0.82rem;
+  color: var(--pm-muted, #b4bcc4);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.pm-footer__link:hover {
+  color: var(--pm-text, #f3f5f7);
+}
+
+@media (max-width: 640px) {
+  .pm-footer {
+    padding: 16px;
+  }
+}
