@@ -1,0 +1,116 @@
+.how-it-works {
+  width: 100%;
+  background-color: var(--pm-bg, #0b0d0e);
+  color: var(--pm-text, #f3f5f7);
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    sans-serif;
+  padding: 24px 28px 80px;
+}
+
+.how-it-works__inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.how-it-works__header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 4px;
+}
+
+.how-it-works__title {
+  margin: 0;
+  font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  text-align: left;
+  color: var(--pm-text, #f3f5f7);
+}
+
+.how-it-works__subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  text-align: left;
+  color: var(--pm-muted, #b4bcc4);
+}
+
+.how-it-works__grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.step-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 22px;
+  border-radius: 12px;
+  background-color: #101315;
+  border: 1px solid var(--pm-border, #24292e);
+  min-width: 0;
+  transition:
+    border-color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.step-card:hover {
+  border-color: rgba(65, 229, 111, 0.5);
+  transform: translateY(-2px);
+}
+
+.step-card__icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: rgba(65, 229, 111, 0.12);
+  border: 1px solid rgba(65, 229, 111, 0.25);
+  color: var(--pm-green, #41e56f);
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.step-card__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--pm-text, #f3f5f7);
+  text-align: left;
+}
+
+.step-card__description {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--pm-muted, #b4bcc4);
+  text-align: left;
+}
+
+@media (max-width: 960px) {
+  .how-it-works__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .how-it-works {
+    padding: 16px 16px 64px;
+  }
+
+  .how-it-works__grid {
+    grid-template-columns: 1fr;
+  }
+}
