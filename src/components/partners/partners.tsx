@@ -1,5 +1,9 @@
 import "./partners.css";
 
+interface ForPartnersProps {
+  onGetStarted?: () => void;
+}
+
 interface PartnerStat {
   id: string;
   value: string;
@@ -59,7 +63,15 @@ const PARTNER_BENEFITS: PartnerBenefit[] = [
   },
 ];
 
-export default function ForPartners() {
+export default function ForPartners({ onGetStarted }: ForPartnersProps) {
+  const handleGetStarted = () => {
+    if (onGetStarted) {
+      onGetStarted();
+      return;
+    }
+    window.location.hash = "#login";
+  };
+
   return (
     <section
       className="partners"
@@ -104,6 +116,16 @@ export default function ForPartners() {
             </article>
           ))}
         </div>
+      </div>
+
+      <div className="partners__cta-row">
+        <button
+          type="button"
+          onClick={handleGetStarted}
+          className="partners__cta"
+        >
+          Get Started
+        </button>
       </div>
     </section>
   );

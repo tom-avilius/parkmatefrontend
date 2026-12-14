@@ -177,7 +177,7 @@ export default function App() {
             onSelectSpace={() => handleOpenFindParking()}
           />
           <HowItWorks />
-          <ForPartners />
+          <ForPartners onGetStarted={() => goToPage("login")} />
         </main>
       )}
     </div>

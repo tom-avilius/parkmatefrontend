@@ -143,6 +143,32 @@
   text-align: left;
 }
 
+.partners__cta-row {
+  width: 100%;
+  margin-top: 28px;
+}
+
+.partners__cta {
+  width: 100%;
+  height: 44px;
+  padding: 0 24px;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--pm-green, #41e56f);
+  color: #07140b;
+  font-size: 0.88rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.partners__cta:hover {
+  filter: brightness(1.06);
+}
 @media (max-width: 1024px) {
   .partners__inner {
     grid-template-columns: 1fr;
